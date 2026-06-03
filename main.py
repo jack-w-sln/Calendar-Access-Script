@@ -15,6 +15,7 @@ SCOPES = [
     "User.Read",
     "Calendars.Read"
 ]
+# check documentation
 
 # =========================
 # AUTH (Device Code Flow)
